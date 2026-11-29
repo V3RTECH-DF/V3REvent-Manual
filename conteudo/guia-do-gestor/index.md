@@ -6,6 +6,7 @@ tema: comecar
 ordem: 14
 papeis:
   - gestor
+semSinonimos: true
 ---
 
 O V3REvent resolve a parte técnica — criar o evento, cobrar a inscrição, emitir documentos e registrar presença. Mas um evento bem-sucedido também depende de **como** você opera a ferramenta. Esta seção reúne boas práticas de organização de eventos amarradas diretamente aos recursos do plugin, na ordem do ciclo de vida do evento.

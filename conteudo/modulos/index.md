@@ -2,6 +2,7 @@
 title: Módulos
 tema: consulta
 ordem: 5
+semSinonimos: true
 ---
 
 Referência detalhada de cada área do V3REvent. Use esta seção para consultar uma tela específica — cada página traz o que a tela faz, os campos importantes, exemplos e dicas.

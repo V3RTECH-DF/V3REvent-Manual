@@ -4,6 +4,7 @@ tema: integracoes
 ordem: 12
 papeis:
   - integrador
+semSinonimos: true
 ---
 
 A tela **Shortcodes e API** (menu do V3REvent) reúne, num só lugar, tudo o que você precisa para **exibir conteúdo do evento em páginas** e **conectar o V3REvent a outros sistemas** — CRM, planilhas, dashboards e, principalmente, automações no [n8n](https://n8n.io). A tela tem **quatro abas**: Shortcodes, Chaves de API, API (referência) e Webhooks.

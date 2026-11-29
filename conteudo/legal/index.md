@@ -2,6 +2,7 @@
 title: Legal
 tema: legal
 ordem: 8
+semSinonimos: true
 ---
 
 Documentos jurídicos do V3REvent:
