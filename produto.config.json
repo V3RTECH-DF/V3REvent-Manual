@@ -1,0 +1,79 @@
+{
+  "nome": "V3REvent",
+  "descricao": "Manual do usuário do V3REvent — gestão de inscrições em eventos para WordPress, pela V3RTECH.",
+  "dominio": "docs.v3revent.v3rtech.com.br",
+  "inicial": "V",
+  "logo": { "horizontal": "/assets/logo.svg" },
+  "favicon": "/assets/favicon.svg",
+  "cores": { "marca": "#1e2d2b", "destaque": "#c2272d", "tinta": "#1e2d2b" },
+  "copyright": "© 2026 V3RTECH. Distribuído sob licença GPL v2 ou posterior.",
+  "suporte": {
+    "rotulo": "Falar com o suporte",
+    "texto": "Dúvida sobre este manual ou sobre o V3REvent? Fale com a equipe da V3RTECH. A dúvida vira melhoria neste manual.",
+    "url": "mailto:suporte@v3rtech.com.br?subject=V3REvent%3A%20d%C3%BAvida%20sobre%20o%20manual",
+    "feedback": "mailto:suporte@v3rtech.com.br?subject=Manual%20V3REvent%3A%20{titulo}&body=P%C3%A1gina%3A%20{url}%0A%0AO%20que%20faltou%3A%20"
+  },
+  "textoBusca": "Procure pelo que você quer fazer — “criar evento”, “credencial”, “cupom de desconto”.",
+  "papeis": [
+    {
+      "id": "gestor",
+      "nome": "Organizo eventos",
+      "descricao": "Cria o evento, acompanha as inscrições, faz o credenciamento e fecha o evento com relatório e certificados.",
+      "icone": "pessoa",
+      "rotuloCaminho": "Ver o caminho de quem organiza",
+      "inicio": "primeiros-passos"
+    },
+    {
+      "id": "integrador",
+      "nome": "Integro ou personalizo o site",
+      "descricao": "Usa shortcodes, a API, webhooks e CSS para ligar o V3REvent a outros sistemas e ao visual do site.",
+      "icone": "codigo",
+      "rotuloCaminho": "Ver o caminho de quem integra",
+      "inicio": "modulos/shortcodes-e-api"
+    }
+  ],
+  "temas": [
+    { "id": "comecar", "nome": "Começar", "secao": "comecar" },
+    { "id": "montar", "nome": "Montar o evento", "descricao": "Criar o evento, configurar página e formulário, preços e cupons.", "secao": "temas" },
+    { "id": "inscricoes", "nome": "Inscrições e participantes", "descricao": "Acompanhar inscrições, editar participantes e a Área do Inscrito.", "secao": "temas" },
+    { "id": "dia", "nome": "No dia e depois", "descricao": "Check-in, documentos, certificados e relatórios.", "secao": "temas" },
+    { "id": "gestao", "nome": "Painel e configurações", "descricao": "Indicadores, configurações da organização, gestão pelo site e ajuda.", "secao": "temas" },
+    { "id": "integracoes", "nome": "Integrações e personalização", "descricao": "Shortcodes, API, webhooks, receitas n8n e CSS.", "secao": "temas" },
+    { "id": "consulta", "nome": "Consulta", "secao": "consulta" },
+    { "id": "legal", "nome": "Legal", "secao": "consulta" }
+  ],
+  "primeirosPassos": ["primeiros-passos", "criar-evento", "guia-do-gestor"],
+  "maisProcurados": [
+    "criar-evento",
+    "guia-do-gestor/descontos-com-cupom",
+    "modulos/checkin",
+    "modulos/inscricoes",
+    "modulos/documentos"
+  ],
+  "atalhos": [
+    { "rotulo": "Primeiros passos", "slug": "primeiros-passos" },
+    { "rotulo": "Novidades", "slug": "novidades" },
+    { "rotulo": "Perguntas frequentes", "slug": "faq" }
+  ],
+  "legal": [
+    { "rotulo": "Termos", "slug": "legal/termos" },
+    { "rotulo": "Privacidade", "slug": "legal/privacidade" }
+  ],
+  "novidades": "novidades",
+  "sinonimos": [
+    ["inscrição", "matrícula", "registro", "cadastro de participante"],
+    ["participante", "inscrito", "delegado"],
+    ["credencial", "crachá", "ingresso", "QR Code"],
+    ["check-in", "credenciamento", "presença", "chamada"],
+    ["cupom", "desconto", "código promocional"],
+    ["certificado", "declaração", "comprovante de participação"],
+    ["recibo", "comprovante", "nota"],
+    ["evento", "atividade", "encontro"],
+    ["webhook", "integração", "automação", "n8n"],
+    ["api", "chave de api", "token"],
+    ["planilha", "importar", "csv", "xlsx"],
+    ["patrocinador", "apoiador", "parceiro"],
+    ["avaliação", "pesquisa", "nps", "feedback"],
+    ["pagamento", "cobrança", "woocommerce", "checkout"]
+  ]
+}

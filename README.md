@@ -1,37 +1,26 @@
-# Manual do usuário — V3REvent
+# Manual do V3REvent
 
-Site Jekyll ([just-the-docs](https://just-the-docs.com/)) do **Manual do Usuário** do
-V3REvent. Publicado em **https://docs.v3revent.v3rtech.com.br/** via GitHub Pages.
+Fonte do manual do usuário do V3REvent (`https://docs.v3revent.v3rtech.com.br`), no modelo Starlight da casa
+(`v3rtech-infra/manuais/modelo-starlight`). Este repositório tem **só conteúdo e identidade**; o publicador do
+servidor da V3RTECH monta o manual dentro do modelo e publica o `dist/`.
 
-> Frente do manual (V3RTECH), desacoplada do plugin — o plugin apenas **linka** para este
-> endereço. Segue o modelo de gestão da família (ref. V3RLGPD).
+| Item | O que é |
+|---|---|
+| `conteudo/` | páginas em Markdown (o caminho é o endereço) |
+| `produto.config.json` | nome, cores, papéis, temas, sinônimos de busca, suporte |
+| `publico/` | imagens e logos, servidos em `/assets/…` |
+| `redirecionamentos.json` | endereços antigos → novos (vazio: todos os endereços foram mantidos) |
+| `urls-antigas.txt` | todos os endereços do site anterior (páginas e arquivos); o teste exige 200 em cada um |
+| `testes/busca.json` | buscas que precisam achar a página certa |
 
-## Como é publicado
+## Publicar
 
-Esta pasta `manual/` **é o clone** do repositório dedicado
-**[V3RTECH-DF/docs-v3revent](https://github.com/V3RTECH-DF/docs-v3revent)**. Edite aqui e
-publique com `bin/publish-manual.sh` (commita + empurra + garante o CNAME). O GitHub Actions
-(`.github/workflows/pages.yml`) builda o Jekyll e publica no GitHub Pages.
-
-```bash
-bin/publish-manual.sh                 # publica o pendente em manual/
-bin/publish-manual.sh -m "mensagem"   # commit personalizado
-```
-
-O `CNAME` (domínio próprio `docs.v3revent.v3rtech.com.br`) e o workflow ficam versionados
-aqui e viajam no push.
-
-## Rodar localmente
+O servidor lê este repositório a cada 2 minutos e remonta o manual quando a pasta muda. Da estação:
 
 ```bash
-bundle install
-bundle exec jekyll serve   # http://127.0.0.1:4000
+/mnt/trabalho/Projetos/V3RTECH/v3rtech-scripts/tools/manuais.sh publicar v3revent
 ```
 
-## Estrutura
-
-- `_config.yml` — configuração do tema (just-the-docs remoto), busca, callouts, rodapé.
-- `_sass/color_schemes/v3revent.scss` — cores da marca (provisório; refinar com visual-identity).
-- `_includes/` — favicon e overrides de tema.
-- `assets/` — logo e favicon (V3REvent).
-- `index.md`, `disclaimer.md`, … — conteúdo do manual (em construção).
+Build local: `MANUAL_DIR=$PWD npm run build` dentro do modelo (veja o README dele). Os arquivos do tema antigo
+(`_config.yml`, `_includes`, `_sass`, `Gemfile`, workflow do GitHub Pages, `CNAME`, `assets/zoom-imagem.*`) saíram:
+a ampliação das capturas agora vem do modelo. O GitHub Pages deste repositório está desligado.

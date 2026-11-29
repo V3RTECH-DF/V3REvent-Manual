@@ -1,0 +1,7 @@
+[
+  { "termo": "cupom", "espera": "/guia-do-gestor/descontos-com-cupom/", "ate": 3, "porque": "a tarefa de desconto por cupom" },
+  { "termo": "credenciamento", "espera": "/modulos/checkin/", "ate": 3, "porque": "sinônimo de check-in" },
+  { "termo": "cracha", "espera": "/modulos/documentos/", "ate": 5, "porque": "sem acento; crachá é a credencial" },
+  { "termo": "webhook", "espera": "/modulos/api-webhooks/", "ate": 3, "porque": "página própria de webhooks" },
+  { "termo": "certificado", "espera": "/modulos/documentos/", "ate": 5, "porque": "certificado é um dos documentos" }
+]
